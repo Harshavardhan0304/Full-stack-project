@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Backgrounds */
+.home-bg {
+    background-image: url("https://thumbs.dreamstime.com/b/event-planning-working-desk-notebook-events-word-computer-pencil-notepad-clock-concept-98612010.jpg");
+}
+
+.details-bg {
+    background-image: url("https://images.unsplash.com/photo-1515169067868-5387ec356754");
+}
+
+.form-bg {
+    background-image: url("https://media.istockphoto.com/id/497347644/photo/hand-pressing-register-now.jpg?s=612x612&w=0&k=20&c=XzXNw7_71cx23yPATWsSnYwGytZW-KU3eTpy3WCFQgw=");
+}
+
+.success-bg {
+    background-image: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d");
+}
+
+/* Heading */
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Card */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+/* Buttons */
+button {
+    padding: 10px;
+    width: 100%;
+    background: #5a5af0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Event grid */
+.event-container {
+    display: flex;
+    gap: 20px;
+}
